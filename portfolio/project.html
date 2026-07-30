@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects — Zohaib Nawaz</title>
+<meta name="description" content="Projects built by Zohaib Nawaz — web apps, AI tools and full stack builds.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="loader"><div class="loader-code">loading_projects()<span class="bar"></span></div></div>
+<div class="cursor-dot"></div>
+<div class="cursor-ring"></div>
+
+<header class="topbar">
+  <nav class="nav">
+    <a href="index.html" class="brand"><span class="brand-mark">ZN</span>zohaib<span class="dot">.</span>dev</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+      <li><a href="assets/Zohaib-Nawaz-CV.pdf" download><i class="fa-solid fa-download"></i> Download CV</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="assets/Zohaib-Nawaz-CV.pdf" download class="nav-cta cv-btn"><i class="fa-solid fa-download"></i> CV</a>
+      <a href="contact.html" class="nav-cta">Let's talk →</a>
+      <button class="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+</header>
+
+<section class="page-hero">
+  <div class="container">
+    <div class="breadcrumb reveal in-view"><span class="cyan">Home</span> / Projects</div>
+    <h1 class="reveal in-view">Things I've actually shipped.</h1>
+    <p class="lead reveal in-view">A mix of full stack builds, AI experiments and frontend work — each one built to solve a real, specific problem.</p>
+  </div>
+</section>
+
+<section class="section-tight">
+  <div class="container">
+    <div class="filter-bar reveal in-view">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="frontend">Frontend</button>
+      <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+      <button class="filter-btn" data-filter="ai">AI</button>
+      <button class="filter-btn" data-filter="backend">Backend</button>
+    </div>
+
+    <div class="grid-3 reveal reveal-stagger">
+
+      <div class="project-card" data-category="frontend web" style="--i:0">
+        <div class="project-cover"><i class="fa-solid fa-id-badge"></i></div>
+        <div class="project-body">
+          <h3>Portfolio Website</h3>
+          <p>A personal portfolio to showcase my skills, projects and contact information with a modern, responsive design.</p>
+          <div class="tag-row">
+            <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
+          </div>
+          <a href="#" class="project-more">Details <i class="fa-solid fa-arrow-right"></i></a>
+          <div class="project-detail">Built as a multi-page site with a consistent design system, scroll animations, a custom cursor and a reusable component structure across pages.</div>
+        </div>
+      </div>
+
+      <div class="project-card" data-category="fullstack ai" style="--i:1">
+        <div class="project-cover"><i class="fa-solid fa-graduation-cap"></i></div>
+        <div class="project-body">
+          <h3>SmartStudy AI</h3>
+          <p>A smart student system with AI features including a dashboard, authentication system, and AI-based assistance for students.</p>
+          <div class="tag-row">
+            <span class="tag">Python</span><span class="tag">Flask</span><span class="tag">SQLite</span><span class="tag">AI</span>
+          </div>
+          <a href="#" class="project-more">Details <i class="fa-solid fa-arrow-right"></i></a>
+          <div class="project-detail">Includes user authentication, a student dashboard and an AI assistant layer for answering student queries and guiding study plans.</div>
+        </div>
+      </div>
+
+      <div class="project-card" data-category="fullstack ai" style="--i:2">
+        <div class="project-cover"><i class="fa-solid fa-cart-shopping"></i><span class="project-badge">Ongoing</span></div>
+        <div class="project-body">
+          <h3>E-commerce Website</h3>
+          <p>A full stack e-commerce platform with user authentication, product listings, cart system, order placement, and AI chatbot integration.</p>
+          <div class="tag-row">
+            <span class="tag">Python</span><span class="tag">Flask</span><span class="tag">SQL</span><span class="tag">AI Chatbot</span>
+          </div>
+          <a href="#" class="project-more">Details <i class="fa-solid fa-arrow-right"></i></a>
+          <div class="project-detail">Currently building out order management and an AI chatbot for customer support, on top of a working auth and product catalog system.</div>
+        </div>
+      </div>
+
+      <div class="project-card" data-category="backend web" style="--i:3">
+        <div class="project-cover"><i class="fa-solid fa-cloud-sun"></i></div>
+        <div class="project-body">
+          <h3>Weather App</h3>
+          <p>A Flask-based weather application that fetches real-time weather data using an external API.</p>
+          <div class="tag-row">
+            <span class="tag">Python</span><span class="tag">Flask</span><span class="tag">REST API</span>
+          </div>
+          <a href="#" class="project-more">Details <i class="fa-solid fa-arrow-right"></i></a>
+          <div class="project-detail">Handles live API requests, parses weather data server-side, and renders it through a clean, simple frontend.</div>
+        </div>
+      </div>
+
+      <div class="project-card" data-category="frontend web" style="--i:4">
+        <div class="project-cover"><i class="fa-solid fa-store"></i></div>
+        <div class="project-body">
+          <h3>Mini E-commerce Store</h3>
+          <p>A frontend-based store with cart and checkout UI built using HTML, CSS, and JavaScript.</p>
+          <div class="tag-row">
+            <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
+          </div>
+          <a href="#" class="project-more">Details <i class="fa-solid fa-arrow-right"></i></a>
+          <div class="project-detail">Focused purely on the frontend experience — product grid, cart state and a checkout flow, all in vanilla JS.</div>
+        </div>
+      </div>
+
+      <div class="project-card" data-category="ai" style="--i:5">
+        <div class="project-cover"><i class="fa-solid fa-image"></i></div>
+        <div class="project-body">
+          <h3>Image Caption Generator</h3>
+          <p>An AI-based project that generates captions for images using machine learning models in Google Colab.</p>
+          <div class="tag-row">
+            <span class="tag">Python</span><span class="tag">Machine Learning</span><span class="tag">Google Colab</span>
+          </div>
+          <a href="#" class="project-more">Details <i class="fa-solid fa-arrow-right"></i></a>
+          <div class="project-detail">Trained and tested an image-captioning pipeline in Colab, experimenting with pretrained vision-language models.</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="cta-band reveal">
+      <h2>Got a project in mind?</h2>
+      <p>Let's talk about what you're trying to build.</p>
+      <div class="btn-row">
+        <a href="contact.html" class="btn btn-primary"><i class="fa-regular fa-envelope"></i> Start a conversation</a>
+        <a href="https://github.com/zohaibswb295" target="_blank" rel="noopener" class="btn btn-ghost"><i class="fa-brands fa-github"></i> View GitHub</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="index.html" class="brand"><span class="brand-mark">ZN</span>zohaib<span class="dot">.</span>dev</a>
+        <p>Aspiring full stack developer & AI enthusiast, building real-world web applications from Islamabad, Pakistan.</p>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col">
+          <h5>Navigate</h5>
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="skills.html">Skills</a>
+          <a href="projects.html">Projects</a>
+        </div>
+        <div class="footer-col">
+          <h5>More</h5>
+          <a href="services.html">Services</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h5>Connect</h5>
+          <a href="mailto:zohaibswb295@gmail.com">Email</a>
+          <a href="https://github.com/zohaibswb295" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.linkedin.com/in/zohaib-nawaz-a867563a3/" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Zohaib Nawaz. All rights reserved.</span>
+      <span>Designed &amp; built with <i class="fa-solid fa-heart" style="color:var(--coral);"></i> in Islamabad</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+<script src="js/script.js"></script>
+</body>
+</html>
